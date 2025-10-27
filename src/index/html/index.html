@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação de Campos com JS</title>
+
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Formulário com Tratamento de Campos</h2>
+
+    <label for="idade">Idade (número inteiro):</label>
+    <input type="text" id="idade" placeholder="Digite a idade" maxlength="3">
+
+    <label for="quantidade">Quantidade (número inteiro):</label>
+    <input type="text" id="quantidade" placeholder="Digite a quantidade" maxlength="5">
+
+    <label for="dataNascimento">Data de Nascimento (dd/mm/aaaa):</label>
+    <input type="text" id="dataNascimento" placeholder="dd/mm/aaaa" maxlength="10">
+
+    <label for="cpf">CPF:</label>
+    <input type="text" id="cpf" placeholder="000.000.000-00" maxlength="14">
+
+    <label for="telefone">Telefone:</label>
+    <input type="text" id="telefone" placeholder="(00) 00000-0000" maxlength="15">
+
+    <label for="cep">CEP:</label>
+    <input type="text" id="cep" placeholder="00000-000" maxlength="9">
+
+    <button id="enviar">Enviar</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
